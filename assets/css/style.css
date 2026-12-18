@@ -810,6 +810,16 @@ figcaption {
 }
 
 /* ---------- Tabellen ---------- */
+.table-wrap {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 26px 0 0;
+}
+
+.table-wrap .table {
+  margin: 0;
+}
+
 .table {
   width: 100%;
   border-collapse: collapse;
@@ -1311,8 +1321,53 @@ figcaption {
     height: 300px;
   }
 
-  .table td:first-child {
+  .table-wrap {
+    overflow-x: visible;
+  }
+
+  .table thead {
+    display: none;
+  }
+
+  .table,
+  .table tbody,
+  .table tr,
+  .table td {
+    display: block;
+    width: 100%;
+  }
+
+  .table tr {
+    border-bottom: 1px solid var(--line);
+    padding: 14px 0;
+  }
+
+  .table tr:first-child {
+    border-top: 1px solid var(--line-strong);
+  }
+
+  .table td {
+    border: 0;
+    padding: 2px 0;
     white-space: normal;
+  }
+
+  .table td::before {
+    content: attr(data-label) " · ";
+    font-family: var(--mono);
+    font-size: 0.68rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .table td:first-child {
+    font-weight: 600;
+    padding-bottom: 6px;
+  }
+
+  .table td:first-child::before {
+    content: none;
   }
 
   .facts__list {
