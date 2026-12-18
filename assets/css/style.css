@@ -809,6 +809,13 @@ figcaption {
   background: var(--line-strong);
 }
 
+.step-media img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  background: var(--paper-2);
+}
+
 /* ---------- Tabellen ---------- */
 .table-wrap {
   overflow-x: auto;
