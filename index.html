@@ -13,6 +13,7 @@
 <meta property="og:description" content="Aufmaß, Beratung, Fertigung und Montage aus einer Werkstatt. Einbaumöbel, Treppen, Türen und Ladenausbauten in Biberach und Oberschwaben.">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/motion.css">
 </head>
 <body>
 <a class="skip" href="#inhalt">Zum Inhalt springen</a>
@@ -37,10 +38,11 @@
 <main id="inhalt">
 
   <section class="hero">
+    <canvas class="hero__dust" aria-hidden="true"></canvas>
     <div class="wrap hero__inner">
       <div class="hero__text">
         <span class="eyebrow">Schreinerei · Meisterbetrieb seit 1954</span>
-        <h1>Aufmaß, Werkstattzeichnung, Fertigung, Montage.</h1>
+        <h1 data-split>Aufmaß, Werkstattzeichnung, Fertigung, Montage.</h1>
         <p class="lead">Schreinerei Vogler baut Einbaumöbel, Treppen, Türen und Ladenausbauten für Häuser und Betriebe in Biberach und Oberschwaben. Gefertigt wird in der eigenen Werkstatt an der Industriestraße.</p>
         <div class="btn-row">
           <a class="btn" href="kontakt.html">Aufmaß anfragen</a>
@@ -48,22 +50,37 @@
         </div>
       </div>
       <figure class="hero__figure">
+        <div class="hero__frame">
         <img src="assets/img/hero-werkbank.jpg" srcset="assets/img/hero-werkbank-800.jpg 800w, assets/img/hero-werkbank.jpg 1600w" sizes="(max-width: 1000px) 100vw, 55vw" width="1600" height="1066" alt="Werkbank in der Schreinerei: Stemmeisen, Bandmaß und Hobelspäne auf massiver Buchenplatte." fetchpriority="high">
+        </div>
         <figcaption>Werkbank, Industriestraße 12 · Foto: Pexels</figcaption>
       </figure>
     </div>
+    <div class="hero__foot">
+      <div class="wrap">
+        <span>Seit 1954 · Industriestraße 12 · Biberach an der Riß</span>
+        <a class="hero__cue" href="#werkstatt">Weiter <i aria-hidden="true"></i></a>
+      </div>
+    </div>
   </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Aufmaß</span><span>Hobelbank</span><span>Eiche</span><span>Zuschnitt</span><span>Ölen</span><span>Furnier</span><span>Esche</span><span>Montage</span><span>Schleifen</span><span>Werkstatt</span><span>Buche</span><span>Fichte</span>
+      <span>Aufmaß</span><span>Hobelbank</span><span>Eiche</span><span>Zuschnitt</span><span>Ölen</span><span>Furnier</span><span>Esche</span><span>Montage</span><span>Schleifen</span><span>Werkstatt</span><span>Buche</span><span>Fichte</span>
+    </div>
+  </div>
 
   <section class="facts" aria-label="Betrieb in Zahlen">
     <div class="wrap">
       <ul class="facts__list">
         <li>
           <span class="facts__label">Gegründet</span>
-          <span class="facts__value">1954, Familienbetrieb in dritter Generation</span>
+          <span class="facts__value"><span data-count="1954">1954</span>, Familienbetrieb in dritter Generation</span>
         </li>
         <li>
           <span class="facts__label">Mitarbeitende</span>
-          <span class="facts__value">11, davon 2 Auszubildende</span>
+          <span class="facts__value"><span data-count="11">11</span>, davon 2 Auszubildende</span>
         </li>
         <li>
           <span class="facts__label">Betriebsform</span>
@@ -87,49 +104,61 @@
         <div>
           <p>Wir übernehmen jeden Auftrag von der ersten Messung bis zur Übergabe. Es gibt keine Zwischenstufe über einen Händler und keine Fremdmontage: Wer bei uns anfragt, spricht mit den Schreinern, die später an der Maschine stehen und auf der Baustelle arbeiten.</p>
           <p>Rund die Hälfte unserer Aufträge sind Einbauten im Bestand, bei denen es auf genaues Aufmaß ankommt: schiefe Wände, alte Balken, gewachsene Grundrisse. Dafür fahren wir vorher raus und messen selbst.</p>
-          <p class="meta" style="margin-top:18px">Werkstatt: 640 m² an der Industriestraße, seit 1998</p>
+          <p class="meta" style="margin-top:18px">Werkstatt: <span data-count="640">640</span> m² an der Industriestraße, seit 1998</p>
           <p style="margin-top:18px"><a href="betrieb.html">Über den Betrieb, die Werkstatt und die Ausbildung</a></p>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section">
-    <div class="wrap">
-      <div class="section__head">
-        <div>
-          <span class="eyebrow">Leistungen</span>
-          <h2>Vier Schritte, ein Ansprechpartner.</h2>
+  <section class="craft" data-craft id="werkstatt" aria-labelledby="fertigung-titel">
+    <div class="craft__stage">
+      <div class="wrap craft__grid">
+        <div class="craft__media">
+          <img class="is-active" src="assets/img/leistung-aufmass-800.jpg" srcset="assets/img/leistung-aufmass-800.jpg 800w, assets/img/leistung-aufmass.jpg 1600w" sizes="(max-width: 899px) 100vw, 44vw" width="800" height="507" alt="Bandmaß und Bleistift auf einem Holzbrett, Maße werden abgetragen.">
+          <img src="assets/img/leistung-beratung-800.jpg" srcset="assets/img/leistung-beratung-800.jpg 800w, assets/img/leistung-beratung.jpg 1600w" sizes="(max-width: 899px) 100vw, 44vw" width="800" height="533" alt="Materialmuster aus Holz, Stein und anderen Werkstoffen auf einem Regal." loading="lazy">
+          <img src="assets/img/leistung-fertigung-800.jpg" srcset="assets/img/leistung-fertigung-800.jpg 800w, assets/img/leistung-fertigung.jpg 1600w" sizes="(max-width: 899px) 100vw, 44vw" width="800" height="533" alt="Bohrmaschine mit Holzspänen beim Bohren einer Leiste." loading="lazy">
+          <img src="assets/img/leistung-montage-800.jpg" srcset="assets/img/leistung-montage-800.jpg 800w, assets/img/leistung-montage.jpg 1600w" sizes="(max-width: 899px) 100vw, 44vw" width="533" height="800" alt="Zwei Personen montieren ein Bauteil an einer Maschine in der Werkstatt." loading="lazy">
+          <span class="craft__count" aria-hidden="true">01 / 04</span>
         </div>
         <div>
-          <p>Jeder Auftrag läuft bei uns in derselben Reihenfolge ab. Das klingt unspektakulär, ist aber der Grund, warum Termine halten: Es wird nichts gefertigt, was nicht vorher aufgemessen und gezeichnet wurde.</p>
+          <span class="eyebrow">Fertigung</span>
+          <h2 id="fertigung-titel" style="font-size:clamp(1.5rem,1.1rem+1.6vw,2.4rem);margin-top:6px">Vier Schritte, ein Ansprechpartner.</h2>
+          <p style="max-width:46ch;color:var(--ink-soft);margin-top:12px">Jeder Auftrag läuft bei uns in derselben Reihenfolge ab. Das klingt unspektakulär, ist aber der Grund, warum Termine halten: Es wird nichts gefertigt, was nicht vorher aufgemessen und gezeichnet wurde.</p>
+          <ol class="craft__list">
+            <li class="is-active">
+              <span class="num">01</span>
+              <div>
+                <h3>Aufmaß</h3>
+                <p>Wir messen im Raum auf, prüfen Wände, Böden und Anschlüsse und halten den Bestand in einer Skizze fest. Ohne Aufmaß geben wir kein Angebot ab.</p>
+              </div>
+            </li>
+            <li>
+              <span class="num">02</span>
+              <div>
+                <h3>Beratung und Planung</h3>
+                <p>Material, Oberfläche, Beschläge, Aufteilung. Wir legen zwei bis drei Varianten mit Werkstattzeichnung vor und rechnen sie durch, bevor gesägt wird.</p>
+              </div>
+            </li>
+            <li>
+              <span class="num">03</span>
+              <div>
+                <h3>Fertigung</h3>
+                <p>Zuschnitt, Korpusse, Fronten, Oberflächenbehandlung: alles in der eigenen Werkstatt. Verarbeitet werden Fichte, Kiefer, Eiche, Esche und Buche, dazu furnierte Platten.</p>
+              </div>
+            </li>
+            <li>
+              <span class="num">04</span>
+              <div>
+                <h3>Montage</h3>
+                <p>Wir montieren mit eigenen Leuten, schützen Böden und Treppenhaus, räumen die Baustelle und übergeben fertig. Nacharbeit läuft über uns und nicht über Dritte.</p>
+              </div>
+            </li>
+          </ol>
+          <p class="craft__hint">Weiter scrollen · die Bilder folgen den Schritten</p>
+          <p style="margin-top:18px"><a href="leistungen.html">Leistungen und Arbeitsschwerpunkte im Einzelnen</a></p>
         </div>
       </div>
-
-      <div class="rows">
-        <article class="row-item">
-          <span class="num">01</span>
-          <h3>Aufmaß</h3>
-          <p>Wir messen im Raum auf, prüfen Wände, Böden und Anschlüsse und halten den Bestand in einer Skizze fest. Ohne Aufmaß geben wir kein Angebot ab.</p>
-        </article>
-        <article class="row-item">
-          <span class="num">02</span>
-          <h3>Beratung und Planung</h3>
-          <p>Material, Oberfläche, Beschläge, Aufteilung. Wir legen zwei bis drei Varianten mit Werkstattzeichnung vor und rechnen sie durch, bevor gesägt wird.</p>
-        </article>
-        <article class="row-item">
-          <span class="num">03</span>
-          <h3>Fertigung</h3>
-          <p>Zuschnitt, Korpusse, Fronten, Oberflächenbehandlung: alles in der eigenen Werkstatt. Verarbeitet werden Fichte, Kiefer, Eiche, Esche und Buche, dazu furnierte Platten.</p>
-        </article>
-        <article class="row-item">
-          <span class="num">04</span>
-          <h3>Montage</h3>
-          <p>Wir montieren mit eigenen Leuten, schützen Böden und Treppenhaus, räumen die Baustelle und übergeben fertig. Nacharbeit läuft über uns und nicht über Dritte.</p>
-        </article>
-      </div>
-
-      <p style="margin-top:26px"><a href="leistungen.html">Leistungen und Arbeitsschwerpunkte im Einzelnen</a></p>
     </div>
   </section>
 
@@ -396,5 +425,6 @@
   ]
 }
 </script>
+<script src="assets/js/motion.js" defer></script>
 </body>
 </html>
